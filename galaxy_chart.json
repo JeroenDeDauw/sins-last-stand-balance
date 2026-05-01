@@ -1,0 +1,691 @@
+{
+    "version": 1,
+    "skybox": "skybox_random",
+    "root_nodes": [
+        {
+            "id": 0,
+            "filling_name": "random_star",
+            "position": [-599.922852, 1300.025879],
+            "rotation": 147.962357,
+            "chance_of_retrograde_orbit": 1.0,
+            "chance_of_first_planet_bonus": 0.0,
+            "chance_of_second_planet_bonus": 0.0,
+            "chance_of_loot": 0.0,
+            "child_nodes": [
+                {
+                    "id": 2,
+                    "filling_name": "player_home_planet",
+                    "position": [-600.0, 1000.0],
+                    "ownership": {
+                        "player_index": 0
+                    },
+                    "orbit_speed_scalar": 0.0,
+                    "ignore_orbit_overlap_checks": true,
+                    "chance_of_loot": 0.0,
+                    "chance_of_first_planet_bonus": 0.0,
+                    "chance_of_second_planet_bonus": 0.0
+                },
+                {
+                    "id": 3,
+                    "filling_name": "player_home_planet",
+                    "position": [-300.0, 1300.0],
+                    "ownership": {
+                        "player_index": 1
+                    },
+                    "orbit_speed_scalar": 0.0,
+                    "ignore_orbit_overlap_checks": true,
+                    "chance_of_loot": 0.0,
+                    "chance_of_first_planet_bonus": 0.0,
+                    "chance_of_second_planet_bonus": 0.0
+                },
+                {
+                    "id": 4,
+                    "filling_name": "player_home_planet",
+                    "position": [-900.0, 1300.0],
+                    "ownership": {
+                        "player_index": 2
+                    },
+                    "orbit_speed_scalar": 0.0,
+                    "ignore_orbit_overlap_checks": true,
+                    "chance_of_loot": 0.0,
+                    "chance_of_first_planet_bonus": 0.0,
+                    "chance_of_second_planet_bonus": 0.0
+                },
+                {
+                    "id": 8,
+                    "filling_name": "player_home_planet",
+                    "position": [-800.0, 1100.0],
+                    "ownership": {
+                        "npc_filling_name": "pranast_united"
+                    },
+                    "orbit_speed_scalar": 0.0,
+                    "ignore_orbit_overlap_checks": true,
+                    "chance_of_loot": 0.0
+                },
+                {
+                    "id": 9,
+                    "filling_name": "player_home_planet",
+                    "position": [-400.0, 1100.0],
+                    "ownership": {
+                        "npc_filling_name": "viturak_cabal"
+                    },
+                    "orbit_speed_scalar": 0.0,
+                    "ignore_orbit_overlap_checks": true,
+                    "chance_of_loot": 0.0
+                },
+                {
+                    "id": 10,
+                    "filling_name": "random_ice_moon_planet",
+                    "position": [-600.0, 800.0],
+                    "ownership": {
+                        "player_index": 0
+                    },
+                    "orbit_speed_scalar": 0.0,
+                    "ignore_orbit_overlap_checks": true,
+                    "chance_of_loot": 0.0
+                },
+                {
+                    "id": 11,
+                    "filling_name": "random_oceanic_planet",
+                    "position": [-700.0, 600.0],
+                    "ownership": {
+                        "player_index": 0
+                    },
+                    "orbit_speed_scalar": 0.0,
+                    "ignore_orbit_overlap_checks": true,
+                    "chance_of_loot": 0.0
+                },
+                {
+                    "id": 12,
+                    "filling_name": "random_ice_asteroid",
+                    "position": [-500.0, 600.0],
+                    "ownership": {
+                        "player_index": 0
+                    },
+                    "orbit_speed_scalar": 0.0,
+                    "ignore_orbit_overlap_checks": true,
+                    "chance_of_loot": 0.0
+                },
+                {
+                    "id": 13,
+                    "filling_name": "random_barren_planet",
+                    "position": [-600.0, 400.0],
+                    "ownership": {
+                        "player_index": 0
+                    },
+                    "orbit_speed_scalar": 0.0,
+                    "ignore_orbit_overlap_checks": true,
+                    "chance_of_loot": 0.0
+                },
+                {
+                    "id": 14,
+                    "filling_name": "random_space_junk_fixture",
+                    "position": [-600.0, 0.0],
+                    "orbit_speed_scalar": 0.0,
+                    "ignore_orbit_overlap_checks": true,
+                    "chance_of_loot": 0.0
+                },
+                {
+                    "id": 15,
+                    "filling_name": "random_radiation_storm_fixture",
+                    "position": [-600.0, -300.0],
+                    "orbit_speed_scalar": 0.0,
+                    "ignore_orbit_overlap_checks": true,
+                    "chance_of_loot": 0.0
+                },
+                {
+                    "id": 16,
+                    "filling_name": "random_ice_moon_planet",
+                    "position": [-100.0, 1300.0],
+                    "ownership": {
+                        "player_index": 1
+                    },
+                    "orbit_speed_scalar": 0.0,
+                    "ignore_orbit_overlap_checks": true,
+                    "chance_of_loot": 0.0
+                },
+                {
+                    "id": 17,
+                    "filling_name": "random_swamp_planet",
+                    "position": [100.0, 1200.0],
+                    "ownership": {
+                        "player_index": 1
+                    },
+                    "orbit_speed_scalar": 0.0,
+                    "ignore_orbit_overlap_checks": true,
+                    "chance_of_loot": 0.0
+                },
+                {
+                    "id": 18,
+                    "filling_name": "random_asteroid_line_cluster",
+                    "position": [100.0, 1400.0],
+                    "ownership": {
+                        "player_index": 1
+                    },
+                    "orbit_speed_scalar": 0.0,
+                    "ignore_orbit_overlap_checks": true,
+                    "chance_of_loot": 0.0
+                },
+                {
+                    "id": 19,
+                    "filling_name": "random_barren_planet",
+                    "position": [300.0, 1300.0],
+                    "ownership": {
+                        "player_index": 1
+                    },
+                    "orbit_speed_scalar": 0.0,
+                    "ignore_orbit_overlap_checks": true,
+                    "chance_of_loot": 0.0
+                },
+                {
+                    "id": 20,
+                    "filling_name": "random_space_junk_fixture",
+                    "position": [700.0, 1300.0],
+                    "orbit_speed_scalar": 0.0,
+                    "ignore_orbit_overlap_checks": true,
+                    "chance_of_loot": 0.0
+                },
+                {
+                    "id": 21,
+                    "filling_name": "random_radiation_storm_fixture",
+                    "position": [1000.0, 1300.0],
+                    "orbit_speed_scalar": 0.0,
+                    "ignore_orbit_overlap_checks": true,
+                    "chance_of_loot": 0.0
+                },
+                {
+                    "id": 22,
+                    "filling_name": "random_ice_moon_planet",
+                    "position": [-1100.0, 1300.0],
+                    "ownership": {
+                        "player_index": 2
+                    },
+                    "orbit_speed_scalar": 0.0,
+                    "ignore_orbit_overlap_checks": true,
+                    "chance_of_loot": 0.0
+                },
+                {
+                    "id": 23,
+                    "filling_name": "random_crystalline_planet",
+                    "position": [-1300.0, 1400.0],
+                    "ownership": {
+                        "player_index": 2
+                    },
+                    "orbit_speed_scalar": 0.0,
+                    "ignore_orbit_overlap_checks": true,
+                    "chance_of_loot": 0.0
+                },
+                {
+                    "id": 24,
+                    "filling_name": "random_hive_asteroid",
+                    "position": [-1300.0, 1200.0],
+                    "ownership": {
+                        "player_index": 2
+                    },
+                    "orbit_speed_scalar": 0.0,
+                    "ignore_orbit_overlap_checks": true,
+                    "chance_of_loot": 0.0
+                },
+                {
+                    "id": 25,
+                    "filling_name": "random_barren_planet",
+                    "position": [-1500.0, 1300.0],
+                    "ownership": {
+                        "player_index": 2
+                    },
+                    "orbit_speed_scalar": 0.0,
+                    "ignore_orbit_overlap_checks": true,
+                    "chance_of_loot": 0.0
+                },
+                {
+                    "id": 26,
+                    "filling_name": "random_space_junk_fixture",
+                    "position": [-1900.0, 1300.0],
+                    "orbit_speed_scalar": 0.0,
+                    "ignore_orbit_overlap_checks": true,
+                    "chance_of_loot": 0.0
+                },
+                {
+                    "id": 27,
+                    "filling_name": "random_radiation_storm_fixture",
+                    "position": [-2200.0, 1300.0],
+                    "orbit_speed_scalar": 0.0,
+                    "ignore_orbit_overlap_checks": true,
+                    "chance_of_loot": 0.0
+                },
+                {
+                    "id": 28,
+                    "filling_name": "random_gas_giant_planet",
+                    "position": [-1000.0, 900.0],
+                    "orbit_speed_scalar": 0.0,
+                    "ignore_orbit_overlap_checks": true,
+                    "chance_of_loot": 0.0
+                },
+                {
+                    "id": 29,
+                    "filling_name": "random_volcanic_planet",
+                    "position": [-1200.0, 900.0],
+                    "orbit_speed_scalar": 0.0,
+                    "ignore_orbit_overlap_checks": true,
+                    "chance_of_loot": 0.0
+                },
+                {
+                    "id": 30,
+                    "filling_name": "random_ice_planet",
+                    "position": [-1000.0, 700.0],
+                    "orbit_speed_scalar": 0.0,
+                    "ignore_orbit_overlap_checks": true,
+                    "chance_of_loot": 0.0
+                },
+                {
+                    "id": 31,
+                    "filling_name": "random_city_planet",
+                    "position": [-1300.0, 600.0],
+                    "orbit_speed_scalar": 0.0,
+                    "ignore_orbit_overlap_checks": true,
+                    "chance_of_loot": 0.0
+                },
+                {
+                    "id": 32,
+                    "filling_name": "random_space_junk_fixture",
+                    "position": [-1600.0, 300.0],
+                    "orbit_speed_scalar": 0.0,
+                    "ignore_orbit_overlap_checks": true,
+                    "chance_of_loot": 0.0
+                },
+                {
+                    "id": 33,
+                    "filling_name": "random_radiation_storm_fixture",
+                    "position": [-1800.0, 100.0],
+                    "orbit_speed_scalar": 0.0,
+                    "ignore_orbit_overlap_checks": true,
+                    "chance_of_loot": 0.0
+                },
+                {
+                    "id": 34,
+                    "filling_name": "random_gas_giant_planet",
+                    "position": [-200.0, 900.0],
+                    "orbit_speed_scalar": 0.0,
+                    "ignore_orbit_overlap_checks": true,
+                    "chance_of_loot": 0.0
+                },
+                {
+                    "id": 35,
+                    "filling_name": "random_volcanic_planet",
+                    "position": [-200.0, 700.0],
+                    "orbit_speed_scalar": 0.0,
+                    "ignore_orbit_overlap_checks": true,
+                    "chance_of_loot": 0.0
+                },
+                {
+                    "id": 36,
+                    "filling_name": "random_ice_planet",
+                    "position": [0.0, 900.0],
+                    "orbit_speed_scalar": 0.0,
+                    "ignore_orbit_overlap_checks": true,
+                    "chance_of_loot": 0.0
+                },
+                {
+                    "id": 37,
+                    "filling_name": "random_magnetic_planet",
+                    "position": [100.0, 600.0],
+                    "orbit_speed_scalar": 0.0,
+                    "ignore_orbit_overlap_checks": true,
+                    "chance_of_loot": 0.0
+                },
+                {
+                    "id": 38,
+                    "filling_name": "random_space_junk_fixture",
+                    "position": [400.0, 300.0],
+                    "orbit_speed_scalar": 0.0,
+                    "ignore_orbit_overlap_checks": true,
+                    "chance_of_loot": 0.0
+                },
+                {
+                    "id": 39,
+                    "filling_name": "random_radiation_storm_fixture",
+                    "position": [600.0, 100.0],
+                    "orbit_speed_scalar": 0.0,
+                    "ignore_orbit_overlap_checks": true,
+                    "chance_of_loot": 0.0
+                },
+                {
+                    "id": 40,
+                    "filling_name": "wormhole_fixture",
+                    "position": [-1400.0, 1000.0],
+                    "orbit_speed_scalar": 0.0,
+                    "ignore_orbit_overlap_checks": true,
+                    "chance_of_loot": 0.0
+                },
+                {
+                    "id": 41,
+                    "filling_name": "wormhole_fixture",
+                    "position": [200.0, 1000.0],
+                    "orbit_speed_scalar": 0.0,
+                    "ignore_orbit_overlap_checks": true,
+                    "chance_of_loot": 0.0
+                }
+            ]
+        },
+        {
+            "id": 1,
+            "filling_name": "random_star",
+            "position": [-600.0, 3300.0],
+            "chance_of_loot": 0.0,
+            "child_nodes": [
+                {
+                    "id": 5,
+                    "filling_name": "player_home_planet",
+                    "position": [-900.0, 3300.0],
+                    "ownership": {
+                        "player_index": 3
+                    },
+                    "orbit_speed_scalar": 0.0,
+                    "ignore_orbit_overlap_checks": true,
+                    "chance_of_loot": 0.0,
+                    "chance_of_first_planet_bonus": 0.0,
+                    "chance_of_second_planet_bonus": 0.0
+                },
+                {
+                    "id": 6,
+                    "filling_name": "player_home_planet",
+                    "position": [-300.0, 3300.0],
+                    "ownership": {
+                        "player_index": 4
+                    },
+                    "orbit_speed_scalar": 0.0,
+                    "ignore_orbit_overlap_checks": true,
+                    "chance_of_loot": 0.0,
+                    "chance_of_first_planet_bonus": 0.0,
+                    "chance_of_second_planet_bonus": 0.0
+                },
+                {
+                    "id": 7,
+                    "filling_name": "player_home_planet",
+                    "position": [-600.0, 3600.0],
+                    "ownership": {
+                        "player_index": 5
+                    },
+                    "orbit_speed_scalar": 0.0,
+                    "ignore_orbit_overlap_checks": true,
+                    "chance_of_loot": 0.0,
+                    "chance_of_first_planet_bonus": 0.0,
+                    "chance_of_second_planet_bonus": 0.0
+                }
+            ]
+        }
+    ],
+    "phase_lanes": [
+        {
+            "id": 42,
+            "node_a": 2,
+            "node_b": 0
+        },
+        {
+            "id": 43,
+            "node_a": 3,
+            "node_b": 0
+        },
+        {
+            "id": 44,
+            "node_a": 4,
+            "node_b": 0
+        },
+        {
+            "id": 45,
+            "node_a": 8,
+            "node_b": 4
+        },
+        {
+            "id": 46,
+            "node_a": 8,
+            "node_b": 2
+        },
+        {
+            "id": 47,
+            "node_a": 2,
+            "node_b": 9
+        },
+        {
+            "id": 48,
+            "node_a": 3,
+            "node_b": 9
+        },
+        {
+            "id": 49,
+            "node_a": 4,
+            "node_b": 22
+        },
+        {
+            "id": 50,
+            "node_a": 22,
+            "node_b": 23
+        },
+        {
+            "id": 51,
+            "node_a": 22,
+            "node_b": 24
+        },
+        {
+            "id": 52,
+            "node_a": 24,
+            "node_b": 25
+        },
+        {
+            "id": 53,
+            "node_a": 23,
+            "node_b": 25
+        },
+        {
+            "id": 54,
+            "node_a": 25,
+            "node_b": 26
+        },
+        {
+            "id": 55,
+            "node_a": 26,
+            "node_b": 27
+        },
+        {
+            "id": 56,
+            "node_a": 2,
+            "node_b": 10
+        },
+        {
+            "id": 57,
+            "node_a": 10,
+            "node_b": 11
+        },
+        {
+            "id": 58,
+            "node_a": 10,
+            "node_b": 12
+        },
+        {
+            "id": 59,
+            "node_a": 13,
+            "node_b": 11
+        },
+        {
+            "id": 60,
+            "node_a": 13,
+            "node_b": 12
+        },
+        {
+            "id": 61,
+            "node_a": 13,
+            "node_b": 14
+        },
+        {
+            "id": 62,
+            "node_a": 14,
+            "node_b": 15
+        },
+        {
+            "id": 63,
+            "node_a": 3,
+            "node_b": 16
+        },
+        {
+            "id": 64,
+            "node_a": 16,
+            "node_b": 18
+        },
+        {
+            "id": 65,
+            "node_a": 16,
+            "node_b": 17
+        },
+        {
+            "id": 66,
+            "node_a": 19,
+            "node_b": 17
+        },
+        {
+            "id": 67,
+            "node_a": 19,
+            "node_b": 18
+        },
+        {
+            "id": 68,
+            "node_a": 19,
+            "node_b": 20
+        },
+        {
+            "id": 69,
+            "node_a": 20,
+            "node_b": 21
+        },
+        {
+            "id": 70,
+            "node_a": 8,
+            "node_b": 28
+        },
+        {
+            "id": 71,
+            "node_a": 28,
+            "node_b": 29
+        },
+        {
+            "id": 72,
+            "node_a": 28,
+            "node_b": 30
+        },
+        {
+            "id": 73,
+            "node_a": 31,
+            "node_b": 29
+        },
+        {
+            "id": 74,
+            "node_a": 31,
+            "node_b": 30
+        },
+        {
+            "id": 75,
+            "node_a": 31,
+            "node_b": 32
+        },
+        {
+            "id": 76,
+            "node_a": 32,
+            "node_b": 33
+        },
+        {
+            "id": 77,
+            "node_a": 9,
+            "node_b": 34
+        },
+        {
+            "id": 78,
+            "node_a": 34,
+            "node_b": 35
+        },
+        {
+            "id": 79,
+            "node_a": 34,
+            "node_b": 36
+        },
+        {
+            "id": 80,
+            "node_a": 37,
+            "node_b": 36
+        },
+        {
+            "id": 81,
+            "node_a": 37,
+            "node_b": 35
+        },
+        {
+            "id": 82,
+            "node_a": 37,
+            "node_b": 38
+        },
+        {
+            "id": 83,
+            "node_a": 38,
+            "node_b": 39
+        },
+        {
+            "id": 84,
+            "node_a": 11,
+            "node_b": 30
+        },
+        {
+            "id": 85,
+            "node_a": 12,
+            "node_b": 35
+        },
+        {
+            "id": 86,
+            "node_a": 36,
+            "node_b": 41
+        },
+        {
+            "id": 87,
+            "node_a": 41,
+            "node_b": 17
+        },
+        {
+            "id": 88,
+            "node_a": 36,
+            "node_b": 17
+        },
+        {
+            "id": 89,
+            "node_a": 29,
+            "node_b": 24
+        },
+        {
+            "id": 90,
+            "node_a": 40,
+            "node_b": 24
+        },
+        {
+            "id": 91,
+            "node_a": 40,
+            "node_b": 29
+        },
+        {
+            "id": 92,
+            "node_a": 1,
+            "node_b": 5
+        },
+        {
+            "id": 93,
+            "node_a": 1,
+            "node_b": 7
+        },
+        {
+            "id": 94,
+            "node_a": 1,
+            "node_b": 6
+        },
+        {
+            "id": 95,
+            "node_a": 40,
+            "node_b": 41,
+            "type": "wormhole"
+        }
+    ]
+}
