@@ -451,7 +451,7 @@
       },
       {
         "minimum_wave_count": 2,
-        "maximum_wave_count": 3,
+        "maximum_wave_count": 4,
         "wave_spawn_units": [
           {
             "player_index": 3,
@@ -594,7 +594,7 @@
       },
       {
         "minimum_wave_count": 2,
-        "maximum_wave_count": 3,
+        "maximum_wave_count": 4,
         "wave_spawn_units": [
           {
             "player_index": 3,
